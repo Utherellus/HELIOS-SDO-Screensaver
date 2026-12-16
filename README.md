@@ -1,4 +1,39 @@
-# Helios SDO v0.1
-Open this directory in Android Studio, use JDK 17 and Gradle 8.9 (install/select a local Gradle distribution if prompted). Install Android SDK 35, sync, then Build > Build APK(s). No Gradle wrapper is bundled. Install the debug APK on Android TV. Open Helios SDO and select Test Screensaver. Any remote key exits preview. For actual dream select Helios SDO in system screensaver settings if supported by the TV firmware.
+# Helios SDO Screensaver
 
-Eight direct NASA MP4 streams, 4x2 layout, 0.5x speed, repeat-one, no persistent cache. Hourly refresh restarts streams. Independent players are not frame-synchronized. Decoder capacity and URL availability need device testing. Source only; not compiled in this environment.
+Turn your Android TV into a solar observatory.
+
+Helios displays recent solar activity using NASA's Solar Dynamics Observatory imagery in eight simultaneous channels.
+
+### Features
+
+- Eight simultaneous solar timelapses
+- Seven AIA wavelengths and HMI Intensitygram
+- Synchronized, continuous playback
+- Customizable 4×2 grid layout
+- Optional adaptive sharpening
+- Native Android TV screensaver integration
+- Offline video caching
+- Automatic update checks on activation and daily at 15:00 UTC
+- Silent background downloads and network retries
+- Continued cached playback during network outages
+- Remote-control-friendly interface
+- No advertisements
+
+### Installation
+
+1. Download the APK from the Assets section.
+2. Sideload it onto your Android TV.
+3. Open Helios and customize your layout.
+4. Select SET AS DEFAULT SCREENSAVER.
+
+Some Android TV manufacturers restrict third-party screensaver selection. An alternative ADB installation method is documented in the repository.
+
+### Compatibility
+
+Tested on TCL 55C7L. Compatibility with other Android TV and Google TV devices may vary.
+
+### Credits
+
+Solar imagery provided by NASA's Solar Dynamics Observatory (SDO), AIA and HMI science teams.
+
+Helios is an independent project and is not affiliated with or endorsed by NASA.
