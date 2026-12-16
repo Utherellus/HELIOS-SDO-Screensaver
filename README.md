@@ -25,6 +25,16 @@ Helios displays recent solar activity using NASA's Solar Dynamics Observatory im
 - Remote-control-friendly interface
 - No advertisements
 
+### Network & Data Consumption
+
+Helios is designed to minimize bandwidth consumption through intelligent local video caching.
+
+- **Initial download:** Approximately 80 MB for all eight wavelengths.
+- **Daily updates:** Approximately 80 MB when all eight videos are refreshed.
+- **Monthly usage:** Approximately 2.4 GB, assuming one full refresh per day.
+
+**Note for metered connections:** These figures are approximate. Actual data consumption may vary depending on video sizes, update frequency and automatic network retries.
+
 ### Installation
 
 1. Download the APK from the Assets section.
