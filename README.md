@@ -3,6 +3,12 @@
 Turn your Android TV into a solar observatory.
 
 Helios displays recent solar activity using NASA's Solar Dynamics Observatory imagery in eight simultaneous channels.
+## Screenshots
+
+<p align="center">
+  <img src="screenshot.png" width="49%">
+  <img src="screenshot2.png" width="49%">
+</p>
 
 ### Features
 
